@@ -1,4 +1,5 @@
 Version 8.0.2
+- Added: The configuration that's selected while creating a game on CnCNet can now be changed from a button in the game lobby afterwards (Credits: CO2-code).
 - Fixed: The Civilian Mammoth Tank's two individual burst shots both had a double cannon sound, causing you to hear four shots in total.
 - Fixed: The Juggernaut's three individual burst shots both had a triple cannon sound, causing you to hear nine shots in total (Credits: Bittah Commander).
 - Fixed: GDI 2: Secure the Region: Two of the Power Plants in the Nod base would always be sold after certain structures were lost, even if the player had already captured those Power Plants (Credits: Bittah Commander).
