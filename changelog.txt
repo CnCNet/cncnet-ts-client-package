@@ -1,10 +1,12 @@
 Version 8.0.1
 - Changed: Updated XNA CnCNet Client to version 2.14.0-rc.10 (https://github.com/CnCNet/xna-cncnet-client/releases) (Credits: 11EJDE11).
+- Changed: Updated OpenTS to version 0.2.0-rc2 (https://github.com/OpenTS-Developers/OpenTS/releases) (Credits: ZivDero).
 - Changed: [8] Super Bridgehead Redux (Humble edit): Removed the increased firing range for cyborgs.
 - Changed: 65 "Popular Custom" maps were changed to a different game mode (Credits: Bittah Commander):
 	- 13 maps were changed to "Default"
 	- 11 maps were changed to "Tower Defense"
 	- 41 maps were changed to "Visceroid Pit"
+- Fixed: Multiplayer games could break on CnCNet tunnels that limit packets to 1024 bytes (Credits: ZivDero).
 - Fixed: Nod 07 [FS]: Determined Retribution: CABAL didn't produce any units to attack the player with (Credits: Bittah Commander, Crimsonum).
 - Fixed: Nod 09 [FS]: Core of the Problem: A cliff piece was missing from a cell.
 - Fixed: [4] Terrace (Credits: Bittah Commander):
