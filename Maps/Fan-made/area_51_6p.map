@@ -1708,6 +1708,7 @@ Name=Loco2move
 
 [Basic]
 Name=Area 51
+Author=ItsMeSeb
 Percent=0
 GameMode=standard
 HomeCell=98

@@ -1177,6 +1177,7 @@ Size=0,0,300,105
 
 [Basic]
 Name=Seaside
+Author=ItsMeSeb
 HomeCell=98
 InitTime=10000
 Official=yes

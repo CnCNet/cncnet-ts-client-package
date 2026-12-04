@@ -1429,6 +1429,7 @@ Recruitable=yes
 
 [Basic]
 Name=Waterfalls
+Author=Wess
 Percent=0
 GameMode=Custom Map
 HomeCell=98
