@@ -1596,7 +1596,8 @@ Size=0,0,220,110
 01000092=1,55,0,1,0,0,0,0,X
 
 [Basic]
-Name=Tiber River Tesla7zap
+Name=Tiber River 2356
+Author=Tesla7zap (?)
 Percent=10
 GameMode=Custom Map
 HomeCell=98

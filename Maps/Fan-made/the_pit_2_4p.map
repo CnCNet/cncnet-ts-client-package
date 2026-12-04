@@ -1294,6 +1294,7 @@ Size=0,0,214,101
 
 [Basic]
 Name=The Pit
+Author=ItsMeSeb
 Percent=0
 GameMode=standard
 HomeCell=98

@@ -1116,7 +1116,7 @@ Size=0,0,156,84
 0AF3EF10-G=yes
 
 [Basic]
-Name=Well of Wealth (Custom Tiberium)
+Name=Well of Wealth
 Percent=0
 GameMode=Custom Map
 HomeCell=98
