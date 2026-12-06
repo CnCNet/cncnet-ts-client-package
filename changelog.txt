@@ -1,3 +1,7 @@
+Version 8.0.2
+- Fixed: The Civilian Mammoth Tank's two individual burst shots both had a double cannon sound, causing you to hear four shots in total.
+- Fixed: The Juggernaut's three individual burst shots both had a triple cannon sound, causing you to hear nine shots in total (Credits: Bittah Commander).
+
 Version 8.0.1
 - Changed: Updated XNA CnCNet Client to version 3.0.0 (https://github.com/CnCNet/xna-cncnet-client/releases) (Credits: 11EJDE11, SadPencil, CnCRAZER, mah_boi, et al.).
 - Changed: Updated OpenTS to version 0.2.0-rc2 (https://github.com/OpenTS-Developers/OpenTS/releases) (Credits: ZivDero).
